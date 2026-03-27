@@ -1,0 +1,26 @@
+# Xcode
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Secrets
+.env
+*.pem
+credentials.json
+
+# Output
+output/
+
+# Claude Code
+.claude/settings.local.json
